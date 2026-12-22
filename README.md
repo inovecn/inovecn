@@ -6,7 +6,9 @@
 
 **Desenvolvedor · Plugins de Minecraft e aplicações**
 
-Meu apelido é **gusta**. Gosto de tirar ideias do jogo e transformar em plugin: menus, cosméticos, efeitos e ferramentas para servidores. Quando um jogador clica em um item no menu, quero que a resposta apareça na hora e faça sentido.
+Meu apelido é **gusta**. E curso Análise e Desenvolvimento de Sistemas. Minha parte favorita de trabalhar com a stack inteira é poder acompanhar uma ação de ponta a ponta. Quando um jogador escolhe um cosmético, por exemplo, me interessa tanto a prévia na tela quanto a forma de salvar a escolha e recuperá-la na próxima partida.
+
+Boa parte dos meus projetos nasce de algo que eu gostaria de usar jogando Minecraft. Também desenvolvo APIs, exploro interfaces para Android e crio experiências multiplayer no Roblox.
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42">
